@@ -60,3 +60,6 @@ h2 { font-size:clamp(24px,5vmin,44px); letter-spacing:.25em; text-shadow:0 0 18p
   #touch { padding:0 8px; } #touch div { gap:8px; } #touch button { width:58px; height:58px; }
   #toast { bottom:4%; max-width:min(420px, 100vw - 300px); font-size:12px; }
 }
+
+/* Keyboard focus is always visible on HUD buttons */
+.icon:focus-visible { outline:2px solid var(--cyan); outline-offset:2px; }
