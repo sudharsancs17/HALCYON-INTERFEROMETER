@@ -35,3 +35,7 @@ Progress is saved in the browser's localStorage under `halcyon-save`.
 ## Testing
 
 `npm test` solves every level with the real physics and laser code.
+
+## Docs
+
+See `docs/` for levels, controls, hazards and laser mechanics.
