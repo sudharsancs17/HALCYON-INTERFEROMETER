@@ -1,0 +1,11 @@
+{
+  "name": "halcyon-interferometer",
+  "version": "1.0.0",
+  "description": "A ten-level 2D sci-fi laser puzzle platformer in plain HTML, CSS and JavaScript.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check game.js",
+    "test": "node tools/solve-levels.js"
+  }
+}
