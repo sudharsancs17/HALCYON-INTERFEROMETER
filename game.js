@@ -114,6 +114,7 @@ const LEVELS = [
 ];
 
 // ===================== PURE GAME LOGIC =====================
+/** Build a fresh, mutable copy of level i with its tile grid. */
 function loadLevel(i) {
   const d = JSON.parse(JSON.stringify(LEVELS[i]));
   const grid = Array.from({ length: ROWS }, (_, y) =>
