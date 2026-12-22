@@ -1,5 +1,6 @@
 'use strict';
-/* HALCYON INTERFEROMETER: THE REALITY BREAKER */
+/* HALCYON INTERFEROMETER: THE REALITY BREAKER
+ * Sections: constants, level data, pure game logic (testable in Node), browser game. */
 
 // ===================== CONSTANTS =====================
 const T = 40, COLS = 32, ROWS = 18, W = COLS * T, H = ROWS * T;
