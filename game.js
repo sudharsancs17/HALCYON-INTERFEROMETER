@@ -4,6 +4,7 @@
 
 // ===================== CONSTANTS =====================
 const T = 40, COLS = 32, ROWS = 18, W = COLS * T, H = ROWS * T;
+// Physics tuning: pixels and seconds.
 const GRAVITY = 1800, JUMP = 700, SPEED = 260, PW = 24, PH = 46, RANGE = 192;
 // 8 beam directions, clockwise on screen: E, SE, S, SW, W, NW, N, NE
 // Beam directions are indices into this table.
