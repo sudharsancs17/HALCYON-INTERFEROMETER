@@ -129,6 +129,7 @@ function loadLevel(i) {
   return d;
 }
 
+/** True for walls, platforms, the level border and closed doors. */
 function isSolid(L, cx, cy) {
   if (cx < 0 || cy < 0 || cx >= COLS || cy >= ROWS) return true;
   if (L.grid[cy][cx] === 1) return true;
