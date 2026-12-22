@@ -1,5 +1,7 @@
 # Halcyon Interferometer: The Reality Breaker
 
+![tests](https://github.com/sudharsancs17/HALCYON-INTERFEROMETER/actions/workflows/test.yml/badge.svg)
+
 A 2D sci-fi laser puzzle platformer in plain HTML, CSS and JavaScript. No engine, no backend, no downloads.
 
 ## Folder structure
