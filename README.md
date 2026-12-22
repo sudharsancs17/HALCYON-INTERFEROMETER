@@ -22,6 +22,10 @@ A 2D sci-fi laser puzzle platformer in plain HTML, CSS and JavaScript. No engine
 
 Without VS Code, double-click `index.html`.
 
+## Play online
+
+Enable GitHub Pages (Settings > Pages > GitHub Actions) and the game deploys on every push to `main`.
+
 ## Controls
 
 Move A/D or arrows, jump Space, rotate E or click, slide Q or drag, restart R, pause Esc, hint H.
