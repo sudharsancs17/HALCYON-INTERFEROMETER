@@ -39,3 +39,7 @@ Progress is saved in the browser's localStorage under `halcyon-save`.
 ## Docs
 
 See `docs/` for levels, controls, hazards and laser mechanics.
+
+## License
+
+MIT, see `LICENSE`.
