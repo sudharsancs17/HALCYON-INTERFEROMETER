@@ -186,6 +186,7 @@ function updateOptics(L, occupied) {
   return opened;
 }
 
+/** Player standing on the floor of tile (x, y). */
 function newPlayer(x, y) {
   return { x: x * T + (T - PW) / 2, y: (y + 1) * T - PH - .01, vx: 0, vy: 0, face: 1, ground: false, coyote: 0, buffer: 0 };
 }
