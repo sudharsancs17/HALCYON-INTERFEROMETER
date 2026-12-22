@@ -238,6 +238,7 @@ function inPortal(p, c) {
   return mid > c[0] * T + 6 && mid < c[0] * T + T - 6 && p.y < (c[1] + 1) * T && p.y + PH > (c[1] - 1) * T;
 }
 const hazardOn = (h, t) => !h.on || (t % (h.on + h.off)) < h.on;
+/** Does the player's box touch this security laser's beam? */
 function hazardHit(h, p) {
   const x1 = (h.x1 + .5) * T, y1 = (h.y1 + .5) * T, x2 = (h.x2 + .5) * T, y2 = (h.y2 + .5) * T;
   const l = Math.min(x1, x2) - (x1 === x2 ? 3 : 18), r = Math.max(x1, x2) + (x1 === x2 ? 3 : 18);
