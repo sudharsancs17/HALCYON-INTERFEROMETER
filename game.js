@@ -247,6 +247,7 @@ function hazardHit(h, p) {
 }
 const onSpikes = (L, p) => p.y + PH > 16 * T + 14 && L.grid[16][Math.floor((p.x + PW / 2) / T)] === 2;
 const inRange = (p, o) => Math.hypot(p.x + PW / 2 - (o.x + .5) * T, p.y + PH / 2 - (o.y + .5) * T) <= RANGE;
+// The exit opens when crystals (level 1) and core receivers (level 10) are satisfied.
 const exitReady = L => (!L.needCrystals || L.crystals.every(c => c.got)) && (L.exitNeed || []).every(id => L.lit.has(id));
 
 // ===================== BROWSER GAME =====================
