@@ -12,3 +12,5 @@
 | 8 | The Hidden Experiment | Multi-step door chain |
 | 9 | Reality Collapse | All mechanics combined |
 | 10 | Halcyon Core | Three-colour core puzzle |
+
+Par times (seconds): L1 45, L2 60, L3 90, L4 100, L5 120, L6 120, L7 120, L8 150, L9 180, L10 240.
