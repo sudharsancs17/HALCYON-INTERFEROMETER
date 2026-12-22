@@ -1,4 +1,4 @@
-:root { --cyan:#35f0ff; --violet:#a970ff; --blue:#4d7cff; --bg:#04061a; }
+:root { color-scheme:dark; --cyan:#35f0ff; --violet:#a970ff; --blue:#4d7cff; --bg:#04061a; }
 * { box-sizing:border-box; margin:0; padding:0; -webkit-tap-highlight-color:transparent; }
 html,body { height:100%; overflow:hidden; background:var(--bg); color:#dff6ff; font-family:'Segoe UI',system-ui,sans-serif; user-select:none; -webkit-user-select:none; }
 #stage { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; }
