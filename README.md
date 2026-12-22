@@ -31,3 +31,7 @@ Levels are the `LEVELS` array in `game.js`, in tile coordinates on a 32 x 18 gri
 Mirror `k` is its angle in steps of 22.5 degrees.
 
 Progress is saved in the browser's localStorage under `halcyon-save`.
+
+## Testing
+
+`npm test` solves every level with the real physics and laser code.
